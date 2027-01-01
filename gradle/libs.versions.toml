@@ -1,12 +1,12 @@
 [versions]
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 # Published runtime floors, deliberately not the newest releases: a library's declared version
 # becomes a minimum for Gradle consumers, so it must not force-upgrade applications.
 # - Jackson 2.18: widely used, no known CVEs. The code only uses APIs present in 2.13
 #   (Kill Bill's parent POM pins 2.13.4); testJackson213 proves it.
 # - slf4j-api 1.7.36: Kill Bill 0.24 ships SLF4J 1.7; the code calls only 1.7 API.
-jackson = "2.18.12"
-jackson-annotations = "2.18.12"
+jackson = "2.18.13"
+jackson-annotations = "2.18.13"
 jackson-min = "2.13.4"
 jackson-databind-min = "2.13.4.2"
 slf4j = "1.7.36"
@@ -14,13 +14,13 @@ slf4j-test = "2.0.20"
 # kotlin-stdlib published with the modules: Kotlin consumers need 2.1+.
 kotlin-stdlib = "2.2.21"
 bouncycastle = "1.87"
-detekt = "2.0.0-alpha.6"
-ktlint-plugin = "14.2.0"
+detekt = "2.0.0-alpha.8"
+ktlint-plugin = "15.0.1"
 ktlint-engine = "1.8.0"
-dokka = "2.3.0"
+dokka = "2.3.1"
 maven-publish = "0.37.0"
 bcv = "0.18.2"
-junit5 = "5.14.4"
+junit5 = "5.14.5"
 mockwebserver = "5.5.1"
 assertj = "3.27.7"
 
